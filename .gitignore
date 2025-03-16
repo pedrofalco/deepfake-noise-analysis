@@ -1,0 +1,5 @@
+env/
+media/
+output/
+.DS_Store
+setup_env.sh
