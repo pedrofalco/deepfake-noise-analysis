@@ -3,10 +3,7 @@ env/
 
 # Media files - EXCLUDE all images (large dataset ~1.4GB)
 # The media/ folder contains training/test images that are too large for git
-media/
-
-# INCLUDE example images folder for testing (small sample images only)
-!media_example/
+/media/
 
 # Generated outputs - EXCLUDE all generated results
 output/
