@@ -1,5 +1,23 @@
+# Virtual Environment
 env/
+
+# Media files - EXCLUDE all images (large dataset ~1.4GB)
+# The media/ folder contains training/test images that are too large for git
 media/
+
+# Generated outputs - EXCLUDE all generated results
 output/
+
+# System files
 .DS_Store
+
+# Setup script (optional, can be regenerated)
 setup_env.sh
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large files
+*.zip
